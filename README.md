@@ -6,7 +6,8 @@ The project demonstrates real-world features such as product listing, cart manag
 
 ### Deployment Link:
 
-[text](https://e-commerce-store-it1u2epo6-sahithi-ks-projects.vercel.app)
+https://e-commerce-store-it1u2epo6-sahithi-ks-projects.vercel.app
+
 
 ### Screenshots:
 
